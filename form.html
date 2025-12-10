@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        
+        html,body{
+            height: 100%;
+        }
+        body{
+            max-width: 1920px;
+        }
+
+        .sec{
+            min-height: 100%;
+            
+        }  
+        .titre{
+            background-color:  blueviolet; 
+            height: 20%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 13%;
+
+        }
+
+        .dev{
+            color: white;
+            font-weight: bolder;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: center;
+        }
+
+        .sign{
+           background-color: white;
+           padding-left: 20px ;
+           padding-right: 20px ;
+           padding-top: 19px;
+           height: 75%;
+        }
+
+        .up{
+            font-size: 30px;
+            margin-bottom: 6px;
+        }
+
+        .fill{
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        /* .plac{
+            
+        } */
+
+         .place{
+        font-size: 1.5rem;
+        margin-top: 3%;
+        } 
+
+        input{
+          margin-bottom: 10px; 
+          margin-top: 8px;
+          padding: 14px;
+          font-size: 1rem;
+          width: 100%;
+          box-sizing: border-box;
+          color: rgb(196, 196, 196);
+          border-radius: 5px;
+        }
+        
+        .btn{
+          display: flex;
+          flex-wrap: wrap;
+          margin-top: 2%;
+        }
+
+        .btn-sign{
+            padding: 5%;
+            border: none;
+            background-color: blueviolet;
+            color: white;
+            width: 100%;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+            font-size: 1.3rem;
+        }
+
+        .btn-google{
+            padding: 5%;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 1.2rem;
+         }
+
+        footer{
+            text-align: center;
+            font-size: 0.8rem;
+            /* height: 5%; */
+            background-color: white;
+            padding: 10px;
+        }
+
+        footer .lien{
+            border: none;
+            background-color: white;
+            color: blueviolet;
+            font-size: 0.7rem;
+        }
+
+        @media screen and (min-width: 768px){
+           .dev{
+             font-size: 5rem;
+           } 
+           .sign{
+             margin-left: 90px;
+            margin-right: 90px; 
+           }
+
+           .corp{
+            margin-top: 30px;
+           }
+
+           .up{
+             font-size: 40px;
+           }
+            
+           .fill{
+              font-size: 1.9rem ;
+              margin-bottom: 30px;
+           }
+
+           .place{
+            font-size: 2.2rem;
+           }
+           
+           input{
+             margin-bottom: 40px; 
+            margin-top: 10px;
+            padding: 20px;
+            font-size: 1.7rem;
+           }
+
+           .btn{
+            margin-top: 12%;
+            display: flex;
+            gap: 15px;
+           }
+           
+           .btn-google{
+             font-size: 30px;
+           }
+
+           .btn-sign{
+            font-size: 30px;
+
+           }
+
+           footer{
+             font-size: 2rem;
+           }
+
+           footer .lien{ 
+              font-size: 2rem;
+            }
+        }
+
+        @media screen and (min-width: 1024px){
+           body{
+            height: auto;
+           }
+           
+            .sec{
+            display: flex;
+            flex-direction: row-reverse;
+            height: 100%;
+            width: 100%;
+           }
+
+           .titre{
+            height: 100svh;
+            display: flex;
+            align-content: stretch;
+           }
+
+           .sign{
+            height: 100%;
+            margin: 0;
+            width: 100%;
+            padding: 0;
+            padding-left: 30px;
+            padding-right: 30px;;
+
+           }
+
+           .up{
+            font-size: 27px;
+           }
+
+           .fill{
+             font-size: 1.3rem;
+             margin-bottom: 20px;
+           }
+
+           .place{
+             font-size: 1.4rem;
+           }
+           
+           input{
+            padding: 4px;
+            font-size: 1.2rem;
+            margin-bottom: 13px;
+           }
+
+           .btn{
+            margin-top: 4px;
+            gap: 3px;
+           }
+
+           .btn-sign{
+            font-size: 1.2rem;
+            padding: 10px;
+           }
+
+           .btn-google{
+               font-size: 1.2rem;
+            padding: 10px;
+           }
+
+           footer{
+             font-size: 1.2rem;
+           }
+
+           footer .lien{
+              font-size: 1.2rem;
+           }
+        }
+ 
+        @media screen and (min-width: 1400px){
+            .sign{
+               display: flex;
+               flex-direction: column;
+               align-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <form class="sec">
+        <div class="titre">
+           <h1 class="dev">devia</h1>
+        </div>
+    
+        <section class="sign">
+            <div class="corp">
+               <div>
+                 <P class="up"><strong>Sign Up</strong></P>
+                 <p class="fill">Fill the form below to create your account </p>
+               </div>
+
+               <div class="formulaire">
+
+                   <div>
+                     <label for="fullname" class="place"> <strong>Full name</strong></label>
+                     <input type="text" id="fullname" placeholder="Enter your name">
+                   </div>
+
+                   <div>
+                        <label for="email" class="place"> <strong>Email</strong></label>
+                        <input type="text" id="email" placeholder="Enter your email">
+                   </div>
+
+                   <div>
+                     <label for="password" class="place"><strong>Password</strong></label>
+                     <input type="text" id="password" placeholder="Enter your password">
+                   </div>
+                
+                   <div>
+                     <label for="passwordconfirm" class="place"> <strong>Confirm password</strong></label>
+                     <input type="text" id="passwordconfirm" placeholder="Confirm your password"><br>
+                   </div>
+                </div>
+
+                <div class="btn">
+                    <button class="btn-sign">Sign up</button>
+                    <button class="btn-google">Sign up with google </button>
+               </div>
+            </div>
+                    <footer>Already now an accound 
+                <button class="lien">
+                    Sign in.
+                </button>
+        </footer>
+        </section>
+
+    </form>
+</body>
+</html>

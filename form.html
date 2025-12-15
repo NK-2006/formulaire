@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>form</title>
     <style>
+        :root{
+         --primary-color: rgb(142, 53, 53);
+         --secondary-color: white;
+        }
+
         *{
             padding: 0;
             margin: 0;
@@ -23,17 +28,20 @@
             
         }  
         .titre{
-            background-color:  blueviolet; 
-            height: 20%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 13%;
+          background-color:  var(--primary-color);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 7%;  
 
+        }
+        
+        img {
+          width: 100%;
         }
 
         .dev{
-            color: white;
+            color: var(--secondary-color);
             font-weight: bolder;
             text-transform: uppercase;
             display: flex;
@@ -41,11 +49,11 @@
         }
 
         .sign{
-           background-color: white;
+           background-color: var(--secondary-color);
            padding-left: 20px ;
            padding-right: 20px ;
            padding-top: 19px;
-           height: 75%;
+            height: 75%; 
         }
 
         .up{
@@ -63,9 +71,9 @@
         } */
 
          .place{
-        font-size: 1.5rem;
-        margin-top: 3%;
-        } 
+          font-size: 1.5rem;
+          margin-top: 3%;
+         } 
 
         input{
           margin-bottom: 10px; 
@@ -87,8 +95,8 @@
         .btn-sign{
             padding: 5%;
             border: none;
-            background-color: blueviolet;
-            color: white;
+            background-color:var(--primary-color);
+            color: var(--secondary-color);
             width: 100%;
             margin-bottom: 1rem;
             border-radius: 5px;
@@ -107,14 +115,14 @@
             text-align: center;
             font-size: 0.8rem;
             /* height: 5%; */
-            background-color: white;
+            background-color: var(--secondary-color);
             padding: 10px;
         }
 
         footer .lien{
             border: none;
-            background-color: white;
-            color: blueviolet;
+            background-color: var(--secondary-color);
+            color: var(--primary-color) ;
             font-size: 0.7rem;
         }
 
@@ -145,7 +153,7 @@
            }
            
            input{
-             margin-bottom: 40px; 
+            margin-bottom: 40px; 
             margin-top: 10px;
             padding: 20px;
             font-size: 1.7rem;
@@ -190,13 +198,21 @@
            .titre{
             height: 100svh;
             display: flex;
-            align-content: stretch;
+            padding: 7%;
+           }
+
+           img{
+            height: 160px;
            }
 
            .sign{
-            height: 100%;
-            margin: 0;
+            height: 100vh;
             width: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+            margin: 0;
             padding: 0;
             padding-left: 30px;
             padding-right: 30px;;
@@ -248,17 +264,58 @@
  
         @media screen and (min-width: 1400px){
             .sign{
-               display: flex;
-               flex-direction: column;
-               align-content: center;
+              display: flex;
+              flex-direction: column;
+             align-content: center;
             }
-        }
+
+            .up{
+              font-size: 2.5rem;
+            }
+
+            .fill{
+               font-size: 1.5rem;
+            }
+
+            .place{
+               font-size: 1.8rem;
+            }
+
+            input{
+               font-size: 1.5rem;
+               padding: 10px;
+            }
+             
+            .btn{
+               gap: 7px;
+               margin-bottom: 13px;
+               margin-top: 20px;
+            }
+
+            .btn-sign {
+               font-size: 1.8rem;
+            }
+
+            .btn-google{
+              font-size: 1.8rem;
+              
+            }
+
+            footer{
+              font-size: 1.7rem;
+            }
+
+            footer .lien{
+              font-size: 1.7rem;
+            }
+      }
     </style>
 </head>
 <body>
     <form class="sec">
         <div class="titre">
-           <h1 class="dev">devia</h1>
+           <!-- <h1 class="dev">devia</h1> -->
+            <img src="devia.jpg" alt="devia">
         </div>
     
         <section class="sign">
